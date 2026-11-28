@@ -128,7 +128,7 @@
 @@ -176,7 +176,8 @@
      return flags;
  }
-
+ 
 -static VkPipelineStageFlags lower_stage2(VkPipelineStageFlags2 flags2)
 +static VkPipelineStageFlags lower_stage2(VkPipelineStageFlags2 flags2,
 +                                        VkPipelineStageFlags fallback)
